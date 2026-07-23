@@ -1,0 +1,12 @@
+[
+  { "question": "¿Cuál es el planeta más grande del sistema solar?", "correct": "Júpiter", "incorrect": ["Saturno", "Tierra", "Marte"] },
+  { "question": "¿Qué elemento químico tiene el símbolo O?", "correct": "Oxígeno", "incorrect": ["Oro", "Osmio", "Carbono"] },
+  { "question": "¿En qué año llegó el hombre a la Luna por primera vez?", "correct": "1969", "incorrect": ["1959", "1979", "1989"] },
+  { "question": "¿Quién pintó la Mona Lisa?", "correct": "Leonardo da Vinci", "incorrect": ["Pablo Picasso", "Vincent van Gogh", "Miguel Ángel"] },
+  { "question": "¿Cuál es el resultado de 8 multiplicado por 7?", "correct": "56", "incorrect": ["54", "48", "64"] },
+  { "question": "¿Cómo se llama un polígono de 5 lados?", "correct": "Pentágono", "incorrect": ["Hexágono", "Heptágono", "Octágono"] },
+  { "question": "¿Quién escribió 'Don Quijote de la Mancha'?", "correct": "Miguel de Cervantes", "incorrect": ["Gabriel García Márquez", "Lope de Vega", "Federico García Lorca"] },
+  { "question": "¿Qué tipo de palabra es 'correr'?", "correct": "Verbo", "incorrect": ["Sustantivo", "Adjetivo", "Adverbio"] },
+  { "question": "¿Cuál es el océano más grande del mundo?", "correct": "Océano Pacífico", "incorrect": ["Océano Atlántico", "Océano Índico", "Océano Ártico"] },
+  { "question": "¿Cuál es el idioma más hablado en el mundo por hablantes nativos?", "correct": "Chino Mandarín", "incorrect": ["Inglés", "Español", "Hindi"] }
+]

@@ -1,0 +1,7 @@
+name = "trivia-worker"
+main = "src/index.ts"
+compatibility_date = "2024-07-23"
+
+# Esto le indica a Cloudflare que sirva los archivos estáticos de esta carpeta automáticamente
+[assets]
+directory = "public"

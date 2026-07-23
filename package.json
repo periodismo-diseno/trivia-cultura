@@ -1,0 +1,17 @@
+{
+  "name": "trivia-worker",
+  "version": "1.0.0",
+  "description": "Juego de Trivia en Cloudflare Workers",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20260723.1",
+    "typescript": "^5.0.0",
+    "wrangler": "^4.114.0"
+  },
+  "dependencies": {
+    "update": "^0.7.4"
+  }
+}

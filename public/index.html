@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juego de Trivia - Cultura General</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>Cultura General</h1>
+            <div class="score-board">Puntuación: <span id="score">0</span></div>
+        </header>
+        <main id="quiz-container">
+            <div id="loader" class="loader">Cargando preguntas...</div>
+            <div id="question-card" class="card hidden">
+                <h2 id="question-text">Pregunta</h2>
+                <div id="options-container" class="options"></div>
+                <div class="progress">
+                    <span id="current-q">1</span> / <span id="total-q">10</span>
+                </div>
+            </div>
+            <div id="result-card" class="card hidden">
+                <h2>¡Juego Terminado!</h2>
+                <p>Tu puntuación final es: <span id="final-score">0</span>/10</p>
+                <button id="restart-btn" class="btn">Jugar de nuevo</button>
+            </div>
+        </main>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
