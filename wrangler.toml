@@ -1,4 +1,4 @@
-name = "trivia-worker"
+name = "trivia-cultura"
 main = "src/index.ts"
 compatibility_date = "2024-07-23"
 
